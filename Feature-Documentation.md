@@ -11,6 +11,16 @@ Pictured: From left to right, Condense view button, Expand view button, Focus vi
 The morph tool in the toolbar can be used to either view an existing word form or create a new one. If a word has multiple forms, the form to be used can be selected via checkbox.  
 <img width="695" height="654" alt="morph_tool" src="https://github.com/user-attachments/assets/d99cdb85-d769-4ec4-b762-368493feecf9" />  
 Pictured: The body of the morph tool displaying the ability to change word forms or choose to create a new one.  
+### Relation Tool
+The relation tool in the toolbar can be used to change a word's relation.  
+<img width="242" height="97" alt="relation_tool" src="https://github.com/user-attachments/assets/1600f61b-abfc-475e-bfdf-0d2be990900a" />  
+Pictured: The body of the relation tool displaying two dropdowns used to change a word's relation.  
+### Sentence Tool
+The sentence tool in the toolbar can be used to merge two sentences together, or split a sentence into two separate sentences.  
+<img width="706" height="583" alt="sentence_tool_merge" src="https://github.com/user-attachments/assets/62bcdecb-d269-4faa-9fbe-5d38e38c7819" />  
+Pictured: The body of the sentence tool set to the merge option, displaying the sentence selector used to confirm which sentence to append to the current one.  
+<img width="702" height="562" alt="sentence_tool_split" src="https://github.com/user-attachments/assets/be842dd6-7152-4748-b47e-7718adceadc4" />  
+Pictured: The body of the sentence tool set to the split option, displaying the selector used to confirm after which word the new sentence should start.  
 ### xml Tool
 The xml tool in the toolbar can be used to view and edit the sentence stored in xml directly.  
 <img width="711" height="769" alt="xml_tool" src="https://github.com/user-attachments/assets/37f5ffcc-3de1-431f-a2bc-2b048be2ff7e" />  
