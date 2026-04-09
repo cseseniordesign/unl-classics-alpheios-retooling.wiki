@@ -1,6 +1,6 @@
-## 5. Editor Page -- Detailed Guide
+## 6. Editor Page -- Detailed Guide
  
-### 5.1 Layout Overview
+### 6.1 Layout Overview
  
 The editor has three distinct areas:
  
@@ -10,7 +10,7 @@ The editor has three distinct areas:
  
 <img width="1250" height="700" alt="image" src="https://github.com/user-attachments/assets/c48e7bd0-59d3-48c6-8f9f-95a211040dd1" />
  
-### 5.2 Header: Navigation Controls
+### 6.2 Header: Navigation Controls
  
 | Control | Action |
 |---|---|
@@ -22,7 +22,7 @@ The editor has three distinct areas:
  
 <img width="493" height="57" alt="image" src="https://github.com/user-attachments/assets/030c8ac4-5278-451a-9201-e613d097ef2c" />
  
-### 5.3 Header: Action Buttons
+### 6.3 Header: Action Buttons
  
 | Button | Behaviour |
 |---|---|
@@ -40,7 +40,7 @@ The editor has three distinct areas:
 > **Important:** Ensure all work is saved before clicking **Exit**. Unsaved data
 > will be lost.
  
-### 5.4 Tool Panel: Treebank (Default Mode)
+### 6.4 Tool Panel: Treebank (Default Mode)
  
 The default view when no tool tab is active. Displays a summary of the current
 selection state and selection-management buttons:
@@ -54,7 +54,7 @@ selection state and selection-management buttons:
 <img width="284" height="60" alt="image" src="https://github.com/user-attachments/assets/abf3c378-2e53-4d41-bc55-ef6964dadb9b" />
 
  
-### 5.5 Tool Panel: Morph
+### 6.5 Tool Panel: Morph
  
 Annotate the morphology of individual words.
  
@@ -72,7 +72,7 @@ Annotate the morphology of individual words.
 <img width="916" height="501" alt="image" src="https://github.com/user-attachments/assets/c35ba9cb-09b8-4a2e-b76c-722ae9530cdd" />
 
  
-### 5.6 Tool Panel: Relation
+### 6.6 Tool Panel: Relation
  
 Assign dependency relation labels between words.
  
@@ -85,7 +85,7 @@ Assign dependency relation labels between words.
  
 <img width="982" height="453" alt="image" src="https://github.com/user-attachments/assets/9c42ce67-44b1-4bea-9afa-6a3c539f6cbe" />
  
-### 5.7 Tool Panel: aT (Artificial Token)
+### 6.7 Tool Panel: aT (Artificial Token)
  
 Add a word to the tree that does not appear in the original text (e.g. an implied verb).
  
@@ -96,7 +96,7 @@ Add a word to the tree that does not appear in the original text (e.g. an implie
  
 <img width="964" height="901" alt="image" src="https://github.com/user-attachments/assets/4b71326c-03d1-481c-aa63-6d3d6b2afb01" />
  
-### 5.8 Tool Panel: Selector
+### 6.8 Tool Panel: Selector
  
 Search for and batch-select tokens across the sentence.
  
@@ -106,7 +106,7 @@ Search for and batch-select tokens across the sentence.
  
 <img width="972" height="811" alt="image" src="https://github.com/user-attachments/assets/d5e9e694-7bfa-4308-a26c-b1e19db018ab" />
  
-### 5.9 Tool Panel: Sentence
+### 6.9 Tool Panel: Sentence
  
 Merge or split sentences in the treebank.
  
@@ -122,7 +122,7 @@ Merge or split sentences in the treebank.
  
 <img width="981" height="843" alt="image" src="https://github.com/user-attachments/assets/09816b95-f183-4927-9782-5e96bf56ab4b" />
  
-### 5.10 Tool Panel: XML
+### 6.10 Tool Panel: XML
  
 View and directly edit the raw ALDT XML for the current sentence.
  
@@ -133,7 +133,7 @@ View and directly edit the raw ALDT XML for the current sentence.
  
 <img width="972" height="788" alt="image" src="https://github.com/user-attachments/assets/6a29d4cd-ba92-46d6-a404-a27572158536" />
  
-### 5.11 Autosave and Manual Save
+### 6.11 Autosave and Manual Save
  
 - Every structural edit is automatically serialized back to XML and written to `localStorage` — no manual action needed during a session
 - The **Save** button triggers a file download of the full treebank as `.xml`
