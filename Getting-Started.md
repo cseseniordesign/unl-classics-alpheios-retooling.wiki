@@ -1,11 +1,11 @@
-## 1. Getting Started
+## 3. Getting Started
  
-### 1.1 Prerequisites
+### 3.1 Prerequisites
 - A modern browser with ES Module support — Chrome or Edge recommended
   - Firefox and Safari have known issues with downloading XML smoothly
 - A local file storage system (for saving downloaded XML files)
  
-### 1.2 Installation
+### 3.2 Installation
 ```bash
 git clone https://github.com/unl-classics/alpheios-retooling.git
 cd unl-classics-alpheios-retooling
@@ -14,7 +14,7 @@ npm install
 No build step is required. `npm install` only fetches Jest and the `xmllint-wasm`
 runtime dependency.
  
-### 1.3 Running the App
+### 3.3 Running the App
  
 **Option A — GitHub Pages (recommended)**
 Open the hosted version directly:
