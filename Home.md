@@ -20,6 +20,8 @@ For students, the project functions as an interactive learning environment that 
 
 Additionally, the platform can support instructors and educators by providing a structured way to assign, review, and assess student work. It enables the facilitation of feedback on syntactic annotations. Overall, the project aims to support both research and pedagogy by making complex linguistic analysis more accessible and interactive.
 
+## Wiki Navigation
+
 ## Link to application:
 
 [Git Pages Link](https://cseseniordesign.github.io/unl-classics-alpheios-retooling/)
