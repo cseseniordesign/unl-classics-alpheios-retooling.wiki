@@ -1,6 +1,6 @@
-## 4. Input Page -- Detailed Guide
+## 5. Input Page -- Detailed Guide
  
-### 4.1 Loading Text
+### 5.1 Loading Text
  
 Two input paths are available:
  
@@ -17,13 +17,13 @@ Two input paths are available:
 
 *Input field for an existing file^*
  
-### 4.2 Language and Direction Settings
+### 5.2 Language and Direction Settings
 - Language options: Greek, Latin, English, Persian, Arabic, Other
 - Text direction: Left-to-Right or Right-to-Left
  
 <img width="389" height="125" alt="image" src="https://github.com/user-attachments/assets/08c78d22-68ee-4509-93e6-4359ec790962" />
  
-### 4.3 Advanced Options
+### 5.3 Advanced Options
 Click **"Click to toggle advanced options…"** to expand:
  
 - **Tagset selector** — choose the annotation format (ALDT, UD, Harrington, etc.)
