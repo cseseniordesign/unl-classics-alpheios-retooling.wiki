@@ -1,13 +1,13 @@
-## 6. Tree Comparison Page -- Detailed Guide
+## 7. Tree Comparison Page -- Detailed Guide
  
 Accessed by uploading two XML files under **Advanced Options → Compare Two Treebanks** on the input page.
  
-### 6.1 Loading Trees
+### 7.1 Loading Trees
 Upload **Tree A** and **Tree B** XML files, then click **Compare**. Tree A appears on the left and acts as the reference; Tree B appears on the right and shows any inconsistencies relative to Tree A.
  
 <img width="769" height="346" alt="image" src="https://github.com/user-attachments/assets/cbd22dd2-9308-470e-8201-16ad62b65a1a" />
  
-### 6.2 Navigating Sentences
+### 7.2 Navigating Sentences
  
 Each tree has its own set of navigation controls (identical to the editor):
 - ⏮ ◀ dropdown ▶ ⏭
@@ -15,13 +15,13 @@ Each tree has its own set of navigation controls (identical to the editor):
  
 <img width="1731" height="56" alt="image" src="https://github.com/user-attachments/assets/52d0e7c4-56b2-4f9d-b855-ed6846b3065e" />
  
-### 6.3 Visual Diff
+### 7.3 Visual Diff
  
 Words with differing head assignments or relation labels are highlighted in Tree B.
  
 <img width="2165" height="977" alt="image" src="https://github.com/user-attachments/assets/0aed0fd2-a34a-4403-93bd-6ca62af682f3" />
  
-### 6.4 Comparison Data Table
+### 7.4 Comparison Data Table
  
 Click the **Table** button or scroll down below the trees to view the empirical
 difference summary:
