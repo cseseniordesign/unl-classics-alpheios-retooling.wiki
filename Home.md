@@ -11,4 +11,4 @@ Alpheios/Arethusa toolchain, running entirely as a static web application.
 - Quick-start summary (one sentence per step, links to full pages)
 - Sidebar navigation links to all wiki pages
  
-`[IMAGE: annotated screenshot of the input page (index.html) as a visual introduction]`
+`<img width="1267" height="696" alt="image" src="https://github.com/user-attachments/assets/2b25c5d4-3956-4198-a07b-c27a8628b054" />`
