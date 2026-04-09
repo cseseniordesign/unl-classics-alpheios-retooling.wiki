@@ -1,6 +1,6 @@
-## 7. Tagsets
+## 8. Tagsets
  
-### 7.1 Supported Tagsets
+### 8.1 Supported Tagsets
  
 | ID | Label | Language | Status |
 |---|---|---|---|
