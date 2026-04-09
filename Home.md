@@ -1,4 +1,4 @@
-## Home
+## 1. Home
  
 Arethusa Lite is a browser-based dependency treebanking editor for ancient and modern languages, built at the University of
 Nebraska–Lincoln Classics department. It is a lightweight reimplementation of the
@@ -6,15 +6,15 @@ Alpheios/Arethusa toolchain, running entirely as a static web application.
  
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2b25c5d4-3956-4198-a07b-c27a8628b054" />
 
-## Link to application:
+## 1.1 Link to application:
 
 [Git Pages Link](https://cseseniordesign.github.io/unl-classics-alpheios-retooling/)
 
-## What is dependency treebanking?
+## 1.2 What is dependency treebanking?
 
 Dependency treebanking is the process of creating annotated linguistic datasets (called treebanks) in which sentences are analyzed and labeled according to dependency grammar, a framework from that represents syntactic structure as relationships between words. In a dependency treebank, each word in a sentence is linked to a “head” word with a labeled relation (such as subject, object, or modifier), forming a tree-like structure that captures how words depend on one another.
 
-## Who is this project for?
+## 1.3 Who is this project for?
 
 This project is developed under the sponsorship of the [University of Nebraska–Lincoln’s Classics and Religious Studies Department](https://classics.unl.edu/). It is designed for a range of users, each with distinct but overlapping applications.
 
