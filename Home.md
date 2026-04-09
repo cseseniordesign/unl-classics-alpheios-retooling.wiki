@@ -6,6 +6,10 @@ Alpheios/Arethusa toolchain, running entirely as a static web application.
  
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2b25c5d4-3956-4198-a07b-c27a8628b054" />
 
+## Link to application:
+
+[Git Pages Link](https://cseseniordesign.github.io/unl-classics-alpheios-retooling/)
+
 ## What is dependency treebanking?
 
 Dependency treebanking is the process of creating annotated linguistic datasets (called treebanks) in which sentences are analyzed and labeled according to dependency grammar, a framework from that represents syntactic structure as relationships between words. In a dependency treebank, each word in a sentence is linked to a “head” word with a labeled relation (such as subject, object, or modifier), forming a tree-like structure that captures how words depend on one another.
@@ -19,10 +23,4 @@ For language researchers, the platform serves as a tool for creating and analyzi
 For students, the project functions as an interactive learning environment that reinforces language acquisition through syntactic analysis. By working directly with annotated texts, students can deepen their understanding of grammar, sentence structure, and translation strategies. The tool also encourages active engagement by allowing learners to construct and visualize their own parses.
 
 Additionally, the platform can support instructors and educators by providing a structured way to assign, review, and assess student work. It enables the facilitation of feedback on syntactic annotations. Overall, the project aims to support both research and pedagogy by making complex linguistic analysis more accessible and interactive.
-
-## Wiki Navigation
-
-## Link to application:
-
-[Git Pages Link](https://cseseniordesign.github.io/unl-classics-alpheios-retooling/)
 
