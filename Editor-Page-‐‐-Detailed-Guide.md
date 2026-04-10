@@ -23,6 +23,8 @@ The editor has three distinct areas:
 <img width="493" height="57" alt="image" src="https://github.com/user-attachments/assets/030c8ac4-5278-451a-9201-e613d097ef2c" />
  
 ### 6.3 Header: Action Buttons
+
+<img width="378" height="61" alt="image" src="https://github.com/user-attachments/assets/32b0bd82-fce4-4df2-a98f-6826075ef76b" />
  
 | Button | Behaviour |
 |---|---|
@@ -32,8 +34,10 @@ The editor has three distinct areas:
 | Questions | Opens the in-app help modal (`questions.html`) covering navigation, editing, and view options |
 | Tree compare | Opens the tree comparison page |
 | Exit | Prompts for confirmation then clears session data and returns to the input page |
- 
-<img width="378" height="61" alt="image" src="https://github.com/user-attachments/assets/32b0bd82-fce4-4df2-a98f-6826075ef76b" />
+
+#### Adding an instructor tree for **Tree compare**
+
+To add a new tree to the instructor set, prepare a valid treebank XML file with the standard <treebank> root element and set its code attribute to a unique 6-digit numeric string (e.g. code='004217') — this is the code you will distribute to students. Place the completed file in the instructorTrees/ folder at the project root, then open app/treebanking/ui/compareModal.js and add the file's basename to the INSTRUCTOR_TREE_FILES array near the top of the file (e.g. 'MyPassage_TEACHER.xml'). That one-line addition is all that is required; the modal will fetch and search the new file automatically the next time a student enters a matching code.
  
 > **Important:** Ensure all work is saved before clicking **Exit**. Unsaved data
 > will be lost.
