@@ -14,7 +14,7 @@
 | `lyon-lat` | Lyon Latin | Latin | Beta |
 | `lyon-grc` | Lyon Greek | Greek | Beta |
  
-<img width="1049" height="164" alt="image" src="https://github.com/user-attachments/assets/95adf00a-5a02-45b0-92af-1644b321eff3" />
+<img width="1049%" height="164%" alt="image" src="https://github.com/user-attachments/assets/95adf00a-5a02-45b0-92af-1644b321eff3" />
 
 ### 8.2 Adding a Custom Tagset
  
