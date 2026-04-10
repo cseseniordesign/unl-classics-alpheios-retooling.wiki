@@ -138,5 +138,14 @@ View and directly edit the raw ALDT XML for the current sentence.
 - Every structural edit is automatically serialized back to XML and written to `localStorage` — no manual action needed during a session
 - The **Save** button triggers a file download of the full treebank as `.xml`
 - On **Exit**, `localStorage` is cleared — download before exiting to keep your work
+
+### 6.12 Hot Keys
  
+| Key | Action |
+|---|---|
+| `Esc` | Deselect all currently selected word tokens |
+| `W` | Move the active selection one word forward in the sentence |
+| `E` | Move the active selection one word backward in the sentence |
+| `Right-click` (tree node) | Opens a quick-edit menu to reassign the word's dependency relation without switching to the Relation tab |
+
 ---
