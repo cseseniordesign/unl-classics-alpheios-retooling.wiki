@@ -8,7 +8,7 @@ The editor has three distinct areas:
 - **Sentence strip** — clickable word tokens for the current sentence
 - **Tool panel** — left sidebar with tabbed annotation tools
  
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/e58d35f8-5246-42c7-b0dc-6cbc3b84a25c" />
+<img width="1000%" height="600%" alt="image" src="https://github.com/user-attachments/assets/e58d35f8-5246-42c7-b0dc-6cbc3b84a25c" />
  
 ### 6.2 Header: Navigation Controls
  
@@ -20,11 +20,11 @@ The editor has three distinct areas:
 | ▶ Single forward arrow | Go to next sentence |
 | ⏭ Double forward arrow | Jump to last sentence |
  
-<img width="493" height="57" alt="image" src="https://github.com/user-attachments/assets/030c8ac4-5278-451a-9201-e613d097ef2c" />
+<img width="493%" height="57%" alt="image" src="https://github.com/user-attachments/assets/030c8ac4-5278-451a-9201-e613d097ef2c" />
  
 ### 6.3 Header: Action Buttons
 
-<img width="378" height="61" alt="image" src="https://github.com/user-attachments/assets/32b0bd82-fce4-4df2-a98f-6826075ef76b" />
+<img width="378%" height="61%" alt="image" src="https://github.com/user-attachments/assets/32b0bd82-fce4-4df2-a98f-6826075ef76b" />
  
 | Button | Behaviour |
 |---|---|
@@ -51,9 +51,9 @@ selection state and selection-management buttons:
 - **Unused** — selects and highlights all words with no assigned head ("unhung" words)
 - **Highlight** — highlights unhung words without adding them to the batch selection
  
-<img width="963" height="271" alt="image" src="https://github.com/user-attachments/assets/df6db173-1f08-4438-8c37-7e4fdef5f5ee" />
+<img width="963%" height="271%" alt="image" src="https://github.com/user-attachments/assets/df6db173-1f08-4438-8c37-7e4fdef5f5ee" />
 
-<img width="284" height="60" alt="image" src="https://github.com/user-attachments/assets/abf3c378-2e53-4d41-bc55-ef6964dadb9b" />
+<img width="284%" height="60%" alt="image" src="https://github.com/user-attachments/assets/abf3c378-2e53-4d41-bc55-ef6964dadb9b" />
 
  
 ### 6.5 Tool Panel: Morph
@@ -69,9 +69,9 @@ Annotate the morphology of individual words.
 - **Preselect** — automatically assigns every word in the sentence the first morphology candidate from the configured service
 - **Alternate Morph** — allows entry of an alternative morphology microservice URL
  
-<img width="976" height="790" alt="image" src="https://github.com/user-attachments/assets/513083bf-8be2-4bc4-a3fd-4e924400b5a8" />
+<img width="976%" height="790%" alt="image" src="https://github.com/user-attachments/assets/513083bf-8be2-4bc4-a3fd-4e924400b5a8" />
 
-<img width="936" height="504" alt="image" src="https://github.com/user-attachments/assets/b29c8afe-9e18-4b06-adad-a07ebae1aa85" />
+<img width="936%" height="504%" alt="image" src="https://github.com/user-attachments/assets/b29c8afe-9e18-4b06-adad-a07ebae1aa85" />
 
  
 ### 6.6 Tool Panel: Relation
@@ -85,7 +85,7 @@ Assign dependency relation labels between words.
 **Cog icon options:**
 - **Advanced Mode** — when multiple words are selected via the Selector or multiple select (ctrl+click), an option appears to assign all selected words the same relation at once
  
-<img width="977" height="562" alt="image" src="https://github.com/user-attachments/assets/250f7fec-5e9f-4c7d-b414-e4810fdf5acf" />
+<img width="977%" height="562%" alt="image" src="https://github.com/user-attachments/assets/250f7fec-5e9f-4c7d-b414-e4810fdf5acf" />
  
 ### 6.7 Tool Panel: aT (Artificial Token)
  
@@ -96,7 +96,7 @@ Add a word to the tree that does not appear in the original text (e.g. an implie
 3. Select the **Insertion Point** (where in the word sequence the token should appear)
 4. Click **Add token**
  
-<img width="967" height="876" alt="image" src="https://github.com/user-attachments/assets/71f4f53b-62e8-442e-bbdb-099aaa5cee55" />
+<img width="967%" height="876%" alt="image" src="https://github.com/user-attachments/assets/71f4f53b-62e8-442e-bbdb-099aaa5cee55" />
  
 ### 6.8 Tool Panel: Selector
  
@@ -106,7 +106,7 @@ Search for and batch-select tokens across the sentence.
 2. Enter a *token*, *form*, or *label* to search by
 3. Matching words are highlighted; click individual words to deselect them from the batch
  
-<img width="970" height="824" alt="image" src="https://github.com/user-attachments/assets/46aaeb53-8401-4dd0-9fb6-3b7112e5f6ea" />
+<img width="970%" height="824%" alt="image" src="https://github.com/user-attachments/assets/46aaeb53-8401-4dd0-9fb6-3b7112e5f6ea" />
  
 ### 6.9 Tool Panel: Sentence
  
@@ -122,7 +122,7 @@ Merge or split sentences in the treebank.
 2. Select a word that will become the last word before the split point
 3. Click **Split sentences**
  
-<img width="968" height="845" alt="image" src="https://github.com/user-attachments/assets/055b8d8d-5590-489d-86c6-ee73753913e9" />
+<img width="968%" height="845%" alt="image" src="https://github.com/user-attachments/assets/055b8d8d-5590-489d-86c6-ee73753913e9" />
  
 ### 6.10 Tool Panel: XML
  
@@ -133,7 +133,7 @@ View and directly edit the raw ALDT XML for the current sentence.
 3. Make changes in the text area
 4. Click **Confirm** — the XML is validated against the schema before being applied
  
-<img width="970" height="1269" alt="image" src="https://github.com/user-attachments/assets/6679d25b-e9dd-41d9-8193-67028dbb1b85" />
+<img width="970%" height="1269%" alt="image" src="https://github.com/user-attachments/assets/6679d25b-e9dd-41d9-8193-67028dbb1b85" />
  
 ### 6.11 Autosave and Manual Save
  
