@@ -33,9 +33,7 @@ The editor has three distinct areas:
 | Tree compare | Opens the tree comparison page |
 | Exit | Prompts for confirmation then clears session data and returns to the input page |
  
-<img width="422" height="55" alt="image" src="https://github.com/user-attachments/assets/c7d7bcfc-9564-44c2-b737-0a76bd9cdd56" />
-
-**UPDATE WHEN BUTTONS ARE CHANGED**
+<img width="378" height="61" alt="image" src="https://github.com/user-attachments/assets/32b0bd82-fce4-4df2-a98f-6826075ef76b" />
  
 > **Important:** Ensure all work is saved before clicking **Exit**. Unsaved data
 > will be lost.
