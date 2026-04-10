@@ -18,6 +18,12 @@ Each tree has its own set of navigation controls (identical to the editor):
 ### 7.3 Visual Diff
  
 Words with differing head assignments or relation labels are highlighted in Tree B.
+
+| Incorrect Type | Description |
+| --- | --- |
+| Relation | When highlighted, this indicates that relation of a word is incorrect |
+| postag | When highlighted, this indicates that morphology of a word is incorrect |
+| Connecting Line | When red, this indicates that the connected nodes do not belong as parent and child |
  
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/915de603-f478-459e-a82f-30a103d6a625" />
  
