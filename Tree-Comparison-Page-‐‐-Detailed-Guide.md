@@ -19,7 +19,7 @@ Each tree has its own set of navigation controls (identical to the editor):
  
 Words with differing head assignments or relation labels are highlighted in Tree B.
  
-<img width="2165" height="977" alt="image" src="https://github.com/user-attachments/assets/0aed0fd2-a34a-4403-93bd-6ca62af682f3" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/915de603-f478-459e-a82f-30a103d6a625" />
  
 ### 7.4 Comparison Data Table
  
