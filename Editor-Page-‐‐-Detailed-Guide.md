@@ -8,7 +8,7 @@ The editor has three distinct areas:
 - **Sentence strip** — clickable word tokens for the current sentence
 - **Tool panel** — left sidebar with tabbed annotation tools
  
-<img width="2554" height="1393" alt="image" src="https://github.com/user-attachments/assets/385d7f91-a1e2-4c89-ad5c-196fc76d5f1c" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/385d7f91-a1e2-4c89-ad5c-196fc76d5f1c" />
  
 ### 6.2 Header: Navigation Controls
  
