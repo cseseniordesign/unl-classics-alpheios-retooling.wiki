@@ -11,7 +11,7 @@
 ├── inputPage.css
 ├── package.json
 ├── jest.config.js
-├── instructorTrees/         Folder for inputting trees to be graded against that contain a 6 digit lookup code
+├── instructorTrees/        Folder for inputting trees to be graded against that contain a 6 digit lookup code
 └── app/
     └── treebanking/
         ├── aT/             Artificial Token utility
