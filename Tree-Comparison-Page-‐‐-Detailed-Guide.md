@@ -5,7 +5,7 @@ Accessed by uploading two XML files under **Advanced Options → Compare Two Tre
 ### 7.1 Loading Trees
 Upload **Tree A** and **Tree B** XML files, then click **Compare**. Tree A appears on the left and acts as the reference; Tree B appears on the right and shows any inconsistencies relative to Tree A.
  
-<img width="769%" height="346%" alt="image" src="https://github.com/user-attachments/assets/cbd22dd2-9308-470e-8201-16ad62b65a1a" />
+<img width="809%" height="345%" alt="image" src="https://github.com/user-attachments/assets/b4917fce-ac24-46b3-94d8-84f6a9d7439d" />
  
 ### 7.2 Navigating Sentences
  
