@@ -4,7 +4,7 @@
 The starting point for all sessions. Users load text, configure language and
 annotation settings, and launch the editor.
  
-<img width="1267%" height="696%" alt="image" src="https://github.com/user-attachments/assets/b45fb42d-1177-462b-8f76-fe8cbcdfd468" />
+<img width="2530%" height="1396%" alt="image" src="https://github.com/user-attachments/assets/7568db60-2d65-4c40-b763-edfb410ec0bb" />
  
 ### 4.2 Editor Page (`treebanking.html`)
 The primary workspace. Displays the dependency tree, sentence token strip, and
