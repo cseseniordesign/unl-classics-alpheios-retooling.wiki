@@ -31,7 +31,7 @@ Click **"Click to toggle advanced options…"** to expand:
 - **Tokenization parameters** — Split Enclitics (on by default), Shift Enclitics
 - **Compare Two Treebanks** — upload Tree A and Tree B XML files and click *Compare* to open the comparison page
  
-<img width="535%" height="440%" alt="image" src="https://github.com/user-attachments/assets/f4222a69-4c26-4d2c-b591-da7ce7eaa8e1" />
+<img width="1170%" height="855%" alt="image" src="https://github.com/user-attachments/assets/f3834c92-c736-4501-a5b8-e9c95578341b" />
 
 *Fully expanded advanced options^*
 
