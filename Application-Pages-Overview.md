@@ -10,7 +10,7 @@ annotation settings, and launch the editor.
 The primary workspace. Displays the dependency tree, sentence token strip, and
 collapsible tool panel.
  
-<img width="1279%" height="699%" alt="image" src="https://github.com/user-attachments/assets/bd2aa9a1-5bd6-46fa-aa05-00eee236e928" />
+<img width="2553%" height="1392%" alt="image" src="https://github.com/user-attachments/assets/adbd20ef-e2fb-4774-b338-3aa11458ca81" />
  
 ### 4.3 Tree Comparison Page (`gs.html`)
 Accessed via Advanced Options on the input page. Loads two XML treebanks side-by-side
