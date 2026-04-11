@@ -32,7 +32,7 @@ The editor has three distinct areas:
 | Undo | Undoes structural changes in reverse order; does not affect other changes |
 | Redo | Redoes undone structural changes in order; does not affect other changes |
 | Questions | Opens the in-app help modal (`questions.html`) covering navigation, editing, and view options |
-| Tree compare | Opens the tree comparison page. To use, click the compare button and input the 6 digit code given to you by your instructor. see [comparison meanings](https://github.com/cseseniordesign/unl-classics-alpheios-retooling/wiki/Tree-Comparison-Page-%E2%80%90%E2%80%90-Detailed-Guide#73-visual-diff) for information into what the comparison is showing |
+| Tree compare | Opens the tree comparison page. To use, click the compare button and input the 6 digit code given to you by your instructor. see [Visual Diff](https://github.com/cseseniordesign/unl-classics-alpheios-retooling/wiki/Tree-Comparison-Page-%E2%80%90%E2%80%90-Detailed-Guide#73-visual-diff) for information into what the comparison is showing |
 | Exit | Prompts for confirmation then clears session data and returns to the input page |
 
 #### Adding an instructor tree for *'Tree compare'*
