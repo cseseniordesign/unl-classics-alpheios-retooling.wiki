@@ -13,7 +13,7 @@ Two input paths are available:
 
 *Text input box^*
 
-<img width="341%" height="69%" alt="image" src="https://github.com/user-attachments/assets/643c10c7-9f7d-4485-bb9d-ed9fb5b2493e" />
+<img width="452%" height="160%" alt="image" src="https://github.com/user-attachments/assets/f8406159-0043-4561-94ab-179bbafe10f6" />
 
 *Input field for an existing file^*
  
