@@ -16,6 +16,6 @@ collapsible tool panel.
 Accessed via Advanced Options on the input page. Loads two XML treebanks side-by-side
 for visual and empirical comparison.
  
-<img width="1265%" height="696%" alt="image" src="https://github.com/user-attachments/assets/27f2a8ee-1d91-459d-958b-14a551a20a5f" />
+<img width="2534%" height="1392%" alt="image" src="https://github.com/user-attachments/assets/077edecf-6e4b-4784-acde-62944235e321" />
  
 ---
