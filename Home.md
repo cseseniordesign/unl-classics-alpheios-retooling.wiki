@@ -6,7 +6,7 @@ Arethusa Lite is a browser-based dependency treebanking editor for ancient and m
 Nebraska–Lincoln Classics department. It is a lightweight reimplementation of the
 Alpheios/Arethusa toolchain, running entirely as a static web application.
  
-<img width="100%" height="60%" alt="image" src="https://github.com/user-attachments/assets/e5d5829e-d4e7-400a-bd5d-331244bd9b5c" />
+<img width="2558%" height="1393%" alt="image" src="https://github.com/user-attachments/assets/b706df32-9493-4de3-a0da-fbe0bf640215" />
 
 ### 1.2 Link to application:
 
