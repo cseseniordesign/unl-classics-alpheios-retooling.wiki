@@ -79,11 +79,12 @@ Annotate the morphology of individual words.
 Assign dependency relation labels between words.
  
 1. Click the **Relation** tab
-2. Click the **child** word — it is highlighted
+2. Click the **child** word - it is highlighted
 3. A relation label menu appears; select the label — the arc and label update immediately above the word in the sentence strip
  
 **Cog icon options:**
-- **Advanced Mode** — when multiple words are selected via the Selector or multiple select (ctrl+click), an option appears to assign all selected words the same relation at once
+- **Advanced Mode** - when multiple words are selected via the Selector or multiple select (ctrl+click), an option appears to assign all selected words the same relation at once
+- **Highlight Unassigned** - Highlights all words in the sentence and the tree that are not assigned a relation tag
  
 <img width="977%" height="562%" alt="image" src="https://github.com/user-attachments/assets/250f7fec-5e9f-4c7d-b414-e4810fdf5acf" />
  
