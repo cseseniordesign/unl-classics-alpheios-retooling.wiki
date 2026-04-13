@@ -21,7 +21,7 @@ Two input paths are available:
 - Language options: Greek, Latin, English, Persian, Arabic, Other
 - Text direction: Left-to-Right or Right-to-Left
  
-<img width="389%" height="125%" alt="image" src="https://github.com/user-attachments/assets/08c78d22-68ee-4509-93e6-4359ec790962" />
+<img width="314%" height="130%" alt="image" src="https://github.com/user-attachments/assets/593cad8a-1744-4b8f-b6ec-a89d656e8ef3" />
  
 ### 5.3 Advanced Options
 Click **"Click to toggle advanced options…"** to expand:
